@@ -1,0 +1,94 @@
+<!doctype html>
+<head><title>Health resource</title>
+<link href="css/HR.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<header>
+	<a href="index.html">
+		<img src="images/logo.png" alt="ABC Primary School" title="ABC Primary School"
+			 width="1500px">
+	</a>
+	</header>
+	<form id="loginForm">
+		<p class="error" id="error-message">Invalid eclasslogin or password</p>
+			<input style="top:20px" type="text" id="eclasslogin" placeholder="eClass login" required>
+		    <input class="password" type="password" placeholder="Password" id="password" required>
+		<img src="images/hide.png" alt="" onClick="passWord()"
+			 class="pass-icon" id="pass-icon">
+		     <button style="padding: 10px;" type="submit" onClick="Login()">Login</button>
+		</form>
+	<script type="text/javascript">
+		let x;
+	function passWord(){
+		if(x==1){
+			document.getElementById('password').type ='password';
+			document.getElementById('pass-icon').type ='images/hide.png';
+			x=0;
+		}
+		else{
+			document.getElementById('password').type ='text';
+			document.getElementById('pass-icon').src ='images/show.png';
+			x=1;
+		}
+	}
+	</script>
+	<hr>
+	<nav>
+	<table cellspacing="15" cellpadding="10">
+		<tr>
+			<td><a href="index.html">Home</a></td>
+			<td><a href="about us.html">About us</a></td>
+			<td><a href="health resource.html">Health resource</a></td>
+			<td><a href="Contact us.html">Contact us</a></td>
+		</tr>
+		</table>
+	</nav>
+	<script>
+	document.getElementById("loginForm").addEventListener("submit",((event)=>{
+		event.preventDefault()												  
+														  
+		let eclasslogin = document.getElementById("eclasslogin").value
+		let password = document.getElementById("password").value
+		const web_el_login = "s202511"												  
+		const web_pw = "Al1254"	
+  if (eclasslogin === web_el_login && password === web_pw){
+	window.location.href="students.html"  
+  }
+  else{
+	  document.getElementById("error-message").style.display="block"
+			
+      }
+}))
+	
+	</script>
+	<h1>Know more about health</h1>
+	<ul>
+	<li style="font-size: 25px">About health food</li>
+		<img src="images/food.png"
+			 height="50%" width="50%">
+		<p>At the most basic level, nutrition is about eating a regular, balanced diet. Good nutrition helps fuel your body. The foods you eat supply the nutrients your body needs to maintain your brain, muscle, bone, nerves, skin, blood circulation, and immune system. Proper nutrition also helps protect you from illness and disease such as heart disease, diabetes, cancer, and osteoporosis.<br>
+There are two major classes of nutrients in food: macronutrients and micronutrients. Macronutrients are carbohydrates, protein, and fat. They supply energy (in the form of calories) and serve as the building blocks for muscles and tissues.<br>
+In comparison, micronutrients are individual vitamins and minerals. They are divided into four categories: water-soluble vitamins, fat-soluble vitamins, microminerals, and trace minerals.
+</p>
+	</ul>
+	<ul>
+	<li style="font-size: 25px">About Sports</li>
+		<img src="images/sports.png"
+			 height="50%" width="50%">
+		<p>Sports refer to a physical activity that is done in order to compete against other teams, players or individuals. Sports are divided into two categories, individual sports and team sports. In individual sports, the athletes compete against each other. Individual examples include tennis and golf.Team examples include football,basketball and hockey.<br>
+		Sports are important for many reasons.It is a great way to stay fit and healthy,it allows you to learn team work skills,it helps you become a leader and it also teaches you about being a good sportsman.</p>
+	</ul>
+	<ul>
+	<li style="font-size: 25px">About physical and mental health</li>
+	<img src="images/p&mh.png"
+		 height="50%" width="50%">
+		 </ul>
+	<img src="images/exp.png"
+		 height="60%" width="60%">
+	<hr>
+	<footer>ABC Primary School</footer>
+	<footer>Adrdress:120 San Po Kong,Wong Tai Sin,Kowloon</footer>
+	<footer>Tel:24768192</footer>
+	<footer>Email:info@abc.edu.hk</footer>
+	
+</body>

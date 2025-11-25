@@ -1,0 +1,129 @@
+<!doctype html>
+<html>
+<head>
+    <title>ABC Primary School </title>
+<link href="css/style.css" rel="stylesheet" type="text/css">
+
+</head>
+<body>
+	<header>
+		<a href="index.html">
+		<img src="images/logo.png" alt="ABC Primary School" title="ABC Primary School"
+			 width="1500px">
+		</a>
+	</header>
+	<form id="loginForm">
+		<p class="error" id="error-message">Invalid eclasslogin or password</p>
+			<input style="top:20px" type="text" id="eclasslogin" placeholder="eClass login" required>
+		    <input class="password" type="password" placeholder="Password" id="password" required>
+		<img src="images/hide.png" alt="" onClick="passWord()"
+			 class="pass-icon" id="pass-icon">
+		     <button style="padding: 10px;" type="submit" onClick="Login()">Login</button>
+		</form>
+	<script type="text/javascript">
+		let x;
+	function passWord(){
+		if(x==1){
+			document.getElementById('password').type ='password';
+			document.getElementById('pass-icon').type ='images/hide.png';
+			x=0;
+		}
+		else{
+			document.getElementById('password').type ='text';
+			document.getElementById('pass-icon').src ='images/show.png';
+		    x=1;
+		}
+	}
+	</script>
+	<nav>
+	<table cellspacing="15" cellpadding="10">
+		<tr>
+			<td><a href="index.html">Home</a></td>
+			<td><a href="about us.html">About us</a></td>
+			<td><a href="health resource.html">Health resource</a></td>
+			<td><a href="Contact us.html">Contact us</a></td>
+		</tr>
+		</table>
+	</nav>
+	<script>
+	document.getElementById("loginForm").addEventListener("submit",((event)=>{
+		event.preventDefault()												  
+														  
+		let eclasslogin = document.getElementById("eclasslogin").value
+		let password = document.getElementById("password").value
+		const web_el_login = "s202511"												  
+		const web_pw = "Al1254"	
+		const web_el_login2 = "s202512"												  
+		const web_pw2 = "Ji5419"	
+		const web_el_login3 = "s202513"												  
+		const web_pw3 = "Ja5408"
+		const web_el_login4 = "s202514"												  
+		const web_pw4 = "El6126"	
+		const web_el_login5 = "s202515"												  
+		const web_pw5 = "Sm9621"	
+		const web_el_login6 = "s202516"												  
+		const web_pw6 = "Wa1071"	
+		
+		 if (eclasslogin === web_el_login && password === web_pw){
+	window.location.href="students.html"  
+  }
+  else{
+	  document.getElementById("error-message").style.display="block"
+			
+      }
+		if (eclasslogin === web_el_login2 && password === web_pw2){
+	window.location.href="student2.html"  
+  }
+  else{
+	  document.getElementById("error-message").style.display="block"
+			
+      }
+		if (eclasslogin === web_el_login3 && password === web_pw3){
+	window.location.href="student3.html"  
+  }
+  else{
+	  document.getElementById("error-message").style.display="block"
+			
+      }
+		if (eclasslogin === web_el_login4 && password === web_pw4){
+	window.location.href="student4.html"  
+  }
+  else{
+	  document.getElementById("error-message").style.display="block"
+			
+      }
+		if (eclasslogin === web_el_login5 && password === web_pw5){
+	window.location.href="student5.html"  
+  }
+  else{
+	  document.getElementById("error-message").style.display="block"
+			
+      }
+		if (eclasslogin === web_el_login6 && password === web_pw6){
+	window.location.href="student6.html"  
+  }
+  else{
+	  document.getElementById("error-message").style.display="block"
+			
+      }
+}))
+	
+	</script>
+	<img src="images/sport.png"
+	     height="600px" width="1000px">
+	<hr>
+	<h1>Last news/activity</h1>
+	<h3><a href="sport rewards pg.html">Sports Award Scheme</a></h3>
+	<img src="images/sport rs.png"
+		 height="150px" width="250px">
+	<h3><a href="influenza vaccination.html">Influenza vaccination</a></h3>
+	<img src="images/influ.png"
+		 height="150px" width="250px">
+	<hr>
+	<footer>ABC Primary School</footer>
+	<footer>Adrdress:120 San Po Kong,Wong Tai Sin,Kowloon</footer>
+	<footer>Tel:24768192</footer>
+	<footer>Email:info@abc.edu.hk</footer>
+	
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UFT-8">
+	<meta name="viewport" content="width=device-width">
+	<title>BMI Calculator</title>
+<link href="css/studs.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+	<header>
+	<a href="index.html">
+		<img src="images/logo.png" alt="ABC Primary School" title="ABC Primary School"
+			 width="1500px">
+	</a>
+	</header>
+	<button style="padding: 15px;position: absolute;top: 20px;right: 30px" id="logoutButton">Logout</button>
+	
+   <main class="container">
+	 <h1 class="title">BMI Calculator</h1>
+	   <div class="input-group">
+		   <!-- INPUT FIELD: NAME -->
+		   <section class="input box">
+		   <label for="name">Name</label>
+		   <input type="text" id="nickname" required>
+		   </section>
+		   
+		   <label for="gender">Gender</label>
+	     <select name="gender">
+		<option value="f">F</option>
+		<option value="m">M</option>
+		</select> <br>
+		   
+		  <!-- INPUT FIELD: AGE -->
+		   <section class="input box">
+		   <label for="age">Age</label>
+		   <input type="number" id="age" required>
+		   </section>
+		   
+		   <!-- INPUT FIELD: WEIGHT -->
+		   <section class="input box">
+		   <label for="weightInput">Weight (kg)</label>
+		   <input type="number" id="weightInput" required>
+		   </section>
+		   
+		   <!-- INPUT FIELD: HEIGHT -->
+		   <section class="input box">
+		   <label for="heightInput">Height (cm)</label>
+		   <input type="number" id="heightInput" required>
+		   </section>
+	   </div>
+	   <!--RESULT -->
+	   <div class="result-box">
+	   <h1 id="resultBmiScore" class="bmi-score">0</h1>
+	     <h3 id="resultBmiCategory" class="bmi-category">N/A</h3>
+	   </div>
+	   <!--BMI RANGE -->
+	   <div class="bmi-range-group">
+		   <section class="underweight">
+		    <div class="bmi-line"></div>
+		   <h5 style="text-align: center" class="bmi-label">Underweight</h5>
+		   <h4 class="bmi-number">&lt;18.5</h4>
+		   </section>
+		   <section class="normal">
+		    <div class="bmi-line"></div>
+		   <h5 style="text-align: center" class="bmi-label">Normal</h5>
+		   <h4 class="bmi-number">18.5 - 24.9</h4>
+		   </section>
+		   <section class="overweight">
+		    <div class="bmi-line"></div>
+		   <h5 style="text-align: center" class="bmi-label">Overweight</h5>
+		   <h4 class="bmi-number">25 - 29.9</h4>
+		   </section>
+		   <section class="obese">
+		    <div class="bmi-line"></div>
+		   <h5 style="text-align: center" class="bmi-label">Obese</h5>
+		   <h4 class="bmi-number">&gt;30</h4>
+		   </section>
+		   <!-- BMI INDICATOR -->
+		   <div id="bmiIndicator" class="bmi-indicator"></div>
+	   </div>
+	   <div class="button-group">
+	   <!-- RESET BUTTON -->
+		   <button id="resetButton" class="reset-button">Reset</button>
+	   <!-- CALCULATE BUTTON-->
+		   <button id="calculateButton" class="calculate-button">Calculate</button>
+	   </div>
+	</main>
+	<img style="width: 500px;display: flex; justify-content: center; align-items: center;" class="photo" id="myImg" src="images/bow-food.jpg"><br>
+	<img class="photo" id="myImg2" src="images/bow-sport.jpg" width="500px">
+	<script src="javascript/script.js" defer></script>
+	
+</body>
+</html>

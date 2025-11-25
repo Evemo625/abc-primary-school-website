@@ -1,0 +1,57 @@
+<!doctype html>
+<head><title>Sports Award Scheme</title>
+<link href="css/style2.0.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<header>
+	<a href="index.html">
+		<img src="images/logo.png" alt="ABC Primary School" title="ABC Primary School"
+			 width="1500px">
+		</a>
+	</header>
+	<form action="">
+			<input style="top:20px" type="text" placeholder="eClass login">
+		    <input class="password" type="password" placeholder="Password" id="password" >
+		<img src="images/hide.png" alt="" onClick="passWord()"
+			 class="pass-icon" id="pass-icon">
+		    <button style="padding: 10px;" type="submit" onClick="Login()">Login</button>
+		</form>
+	<script type="text/javascript">
+		let x;
+	function passWord(){
+		if(x==1){
+			document.getElementById('password').type ='password';
+			document.getElementById('pass-icon').type ='images/hide.png';
+			x=0;
+		}
+		else{
+			document.getElementById('password').type ='text';
+			document.getElementById('pass-icon').src ='images/show.png';
+			x=1;
+		}
+	}
+	</script>
+	<hr>
+	<nav>
+	<table cellspacing="15" cellpadding="10">
+		<tr>
+			<td><a href="index.html">Home</a></td>
+			<td><a href="about us.html">About us</a></td>
+			<td><a href="health resource.html">Health resource</a></td>
+			<td><a href="Contact us.html">Contact us</a></td>
+		</tr>
+		</table>
+	</nav>
+	<h2>Sports Award Scheme</h2>
+	<img src="images/sport rs.png"
+		 height="300px" width="450px">
+<p>Through this reward program,it can encourage students to do sports regularly,making it a lifestyle habit and improving their overall physical and meantal health.Also,it cultivates students' enjoyment of sports and finds your own interests.If you can finish this program,you can get a exquisite prize.
+	</p>
+	<hr>
+	<footer>ABC Primary School</footer>
+	<footer>Adrdress:162 Hammer Hill Road,Diamond Hill,Kowloon</footer>
+	<footer>Tel:24768192</footer>
+	<footer>Email:info@abc.edu.hk</footer>
+	
+</body>
+	

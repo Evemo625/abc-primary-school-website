@@ -1,0 +1,86 @@
+<!doctype html>
+<head><title>About us</title>
+<link href="css/about us.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<header>
+	<a href="index.html">
+		<img src="images/logo.png" alt="ABC Primary School" title="ABC Primary School"
+			 width="1500px">
+	</a>
+	</header>
+	<form id="loginForm">
+		<p class="error" id="error-message">Invalid eclasslogin or password</p>
+			<input style="top:20px" type="text" id="eclasslogin" placeholder="eClass login" required>
+		    <input class="password" type="password" placeholder="Password" id="password" required>
+		<img src="images/hide.png" alt="" onClick="passWord()"
+			 class="pass-icon" id="pass-icon">
+		     <button style="padding: 10px;" type="submit" onClick="Login()">Login</button>
+		</form>
+	<script type="text/javascript">
+		let x;
+	function passWord(){
+		if(x==1){
+			document.getElementById('password').type ='password';
+			document.getElementById('pass-icon').type ='images/hide.png';
+			x=0;
+		}
+		else{
+			document.getElementById('password').type ='text';
+			document.getElementById('pass-icon').src ='images/show.png';
+			x=1;
+		}
+	}
+	</script>
+	<hr>
+	<nav>
+	<table cellspacing="15" cellpadding="10">
+		<tr>
+			<td><a href="index.html">Home</a></td>
+			<td><a href="about us.html">About us</a></td>
+			<td><a href="health resource.html">Health resource</a></td>
+			<td><a href="Contact us.html">Contact us</a></td>
+		</tr>
+		</table>
+	
+	</nav>
+	<script>
+	document.getElementById("loginForm").addEventListener("submit",((event)=>{
+		event.preventDefault()												  
+														  
+		let eclasslogin = document.getElementById("eclasslogin").value
+		let password = document.getElementById("password").value
+		const web_el_login = "s202511"												  
+		const web_pw = "Al1254"	
+  if (eclasslogin === web_el_login && password === web_pw){
+	window.location.href="students.html"  
+  }
+  else{
+	  document.getElementById("error-message").style.display="block"
+			
+      }
+}))
+	
+	</script>
+	<h1>School Motto</h1>
+	<h2>Benevolence Righteousness Propriety Wisdom</h2>
+	<h1>Principal's Message</h1>
+	<img class="img_pri"  src="images/principal.png">
+	<p>Dear students and parents,<br>
+	   As we embark on a new semester,I wish to talk to you our school motto that is the cornerstones of exemplary character:Benevolence,Righteousness,Propriety and Wisdom.My sincere hope is that we all strive to emboay these virtues,integrating them into our daily lives.It aims not only for academic excellence but also becomes respected individuals who contribute positively to the world.<br>
+		Let us work together to make our school a community of wisdom and warmth.<br>
+	</p>
+	<p>Ms.Lee Yi Xin<br>
+	   September in 2024<br></p>
+	<h1>School Video</h1>
+	<a
+	href= "https://youtu.be/JqXJUrHyd5M?si=_cxLpTbUiGBQwda4">
+		School Intro Video
+	   </a>
+	<hr>
+	<footer>ABC Primary School</footer>
+	<footer>Adrdress:120 San Po Kong,Wong Tai Sin,Kowloon</footer>
+	<footer>Tel:24768192</footer>
+	<footer>Email:info@abc.edu.hk</footer>
+	
+</body>
